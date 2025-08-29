@@ -46,24 +46,24 @@ document.addEventListener("DOMContentLoaded", function () {
         img.style.borderRadius = "8px";
         img.style.border = "2px solid #ddd";
     }
+    //Funcion para cambiar color y font
+    window.cambiarColor = function () {
+        const subtitulo = document.getElementById("tittle");
+        const texto = document.getElementById("texto-descripcion");
+        const colorPicker = document.getElementById("colorPicker");
 
-window.cambiarColor = function () {
-    const subtitulo = document.getElementById("tittle");
-    const texto = document.getElementById("texto-descripcion");
-    const colorPicker = document.getElementById("colorPicker");
-
-    colorPicker.click();
+        colorPicker.click();
 
 
-    colorPicker.oninput = function () {
-        const color = colorPicker.value;
-        subtitulo.style.color = color;
+        colorPicker.oninput = function () {
+            const color = colorPicker.value;
+            subtitulo.style.color = color;
 
-        // Cambiamos también la fuente
-        subtitulo.style.fontFamily = "Arial, sans-serif";
-        texto.style.fontFamily = "Arial, sans-serif";
+            // Cambiamos también la fuente
+            subtitulo.style.fontFamily = "Arial, sans-serif";
+            texto.style.fontFamily = "Arial, sans-serif";
+        };
     };
-};
 
 
     //Funcion para cambiar titulo de la pagina <header>

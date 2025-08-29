@@ -1,9 +1,9 @@
 body {
-  font-family: 'Times New Roman', Times, serif;
-  margin: 30px;
-  line-height: 1.6;
-  background-color: #eef7ff;
-  color: #000000;
+    font-family: 'Times New Roman', Times, serif;
+    margin: 30px;
+    line-height: 1.6;
+    background-color: #eef7ff;
+    color: #000000;
 }
 
 header {
@@ -16,10 +16,10 @@ header {
 
 h2 {
 
-  margin-top: 20px;
+    margin-top: 20px;
 }
 
-.content1{
+.content1 {
     display: grid;
     grid-template-columns: 1fr 2.5fr;
     align-items: start;
@@ -59,4 +59,3 @@ h2 {
 .button-container button:hover {
     background: #00875f;
 }
-
